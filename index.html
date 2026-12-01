@@ -54,7 +54,7 @@
         <div class="fact"><dt>참가 대상</dt><dd>안양대학교 재학생 누구나<small>전공·학년 무관, 2~4인 1팀 (개인 신청 가능)</small></dd></div>
         <div class="fact"><dt>주제</dt><dd>AI+X<small>X = 내 전공 또는 우리 주변의 문제</small></dd></div>
         <div class="fact"><dt>진행</dt><dd>예선 서면 심사 → 본선 발표·시연<small>본선 <span class="num" data-date="finalDay" data-fmt="mdw">12.3.(목)</span></small></dd></div>
-        <div class="fact"><dt>시상</dt><dd><span class="prize">총 75만원</span><small>최우수상 1팀 30만원 · 우수상 3팀 각 15만원</small></dd></div>
+        <div class="fact"><dt>시상</dt><dd><span class="prize">10팀 시상</span><small>최우수 1 · 우수 3 · 장려 2 · 입선 4 (상금 총 75만원)</small></dd></div>
       </dl>
     </div>
   </div>
@@ -112,7 +112,7 @@
     <div class="wrap">
       <p class="kicker">TEAMS</p>
       <h2>참가 팀<span class="count num" id="team-count"></span></h2>
-      <p class="intro">신청 순서대로 실었습니다. 주제는 예선 자료 제출 전까지 바뀔 수 있습니다.</p>
+      <p class="intro">신청 순서대로 실었습니다. 본선에 오른 15팀은 '본선 진출'로 표시했습니다.</p>
       <ul class="teams" id="team-list"></ul>
     </div>
   </section>
@@ -173,7 +173,7 @@
             </tbody>
           </table>
         </div>
-        <p class="after-note">예선·본선 자료 제출 방법은 <span data-date="confirm" data-fmt="mdw">11.10.(화)</span> 참가 확정 안내에서 알려 드립니다.</p>
+        <p class="after-note">본선 자료는 <span data-date="finalSubmit" data-fmt="mdwt">12.2.(수) 18:00</span>까지 seha@gs.anyang.ac.kr로 보내 주세요. 메일 제목은 [AI경진대회 본선] 접수번호_팀명입니다. 제출한 뒤에 수정한 자료로 발표해도 됩니다.</p>
       </div>
     </div>
   </section>
@@ -182,11 +182,10 @@
     <div class="wrap">
       <p class="kicker">FINAL</p>
       <h2>본선은 발표와 라이브 시연</h2>
-      <p class="intro">본선은 팀당 15분입니다. 진출팀 수에 따라 시간이 조정되면 미리 안내합니다.</p>
-      <div class="demo" aria-label="본선 15분 구성">
-        <div><b class="num">5분</b><span>발표</span></div>
-        <div><b class="num">5분</b><span>라이브 시연</span></div>
-        <div><b class="num">5분</b><span>질의응답</span></div>
+      <p class="intro">본선은 팀당 10분입니다. 발표 7분에는 시연이 포함되며, 7분이 지나면 발표 중이라도 바로 질의응답으로 넘어갑니다.</p>
+      <div class="demo" aria-label="본선 10분 구성" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <div><b class="num">7분</b><span>발표·시연</span></div>
+        <div><b class="num">3분</b><span>질의응답</span></div>
       </div>
       <div class="two">
         <div>
@@ -203,12 +202,40 @@
         <div>
           <h3>시연 안내</h3>
           <ul class="checks" style="margin-top:12px">
-            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시연은 팀이 준비한 노트북으로 합니다. 발표 전에 장비 연결 점검 시간을 드립니다.</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>노트북에서 돌리기 어려운 모델은 클라우드나 서버에 미리 띄워 두고 시연할 수 있습니다.</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>네트워크나 장비 문제로 시연이 어려우면 제출한 백업 영상으로 대신할 수 있습니다. 반영 여부는 심사위원이 판단합니다.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>모든 팀은 <span data-date="finalDay" data-fmt="mdw">12.3.(목)</span> 09:40까지 발표장에 와서, 발표장 PC 바탕화면의 '2026 AI 경진대회' 폴더에 발표자료와 시연 파일을 '순서_팀명'으로 저장합니다.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>시연은 발표장 PC로 하거나 시연 영상으로 대신할 수 있습니다. 발표 중에 자료를 바꿀 시간은 따로 드리지 않습니다.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>발표장 PC에서 돌리기 어려운 모델은 클라우드나 서버에 미리 띄워 두고 시연할 수 있습니다.</span></li>
           </ul>
           <p class="tip">개발 기간이 짧습니다. <mark>사용자 한 명, 상황 하나, 핵심 기능 1~2개</mark>로 범위를 좁히세요.</p>
         </div>
+      </div>
+      <h3 style="margin-top:40px">발표 순서</h3>
+      <p class="intro" style="margin-bottom:16px">발표 순서는 무작위 추첨으로 정했습니다. 자기 팀 발표 순서에는 팀원 모두 참석해 주세요(수업 등 부득이한 경우 제외).</p>
+      <div class="table-box">
+          <table>
+            <thead><tr><th scope="col">순서</th><th scope="col">팀명</th><th scope="col">시간</th></tr></thead>
+            <tbody>
+              <tr><td class="k num"></td><td>본선 진행 안내</td><td class="num">10:00</td></tr>
+              <tr><td class="k num">1</td><td>For god</td><td class="num">10:05</td></tr>
+              <tr><td class="k num">2</td><td>환전</td><td class="num">10:15</td></tr>
+              <tr><td class="k num">3</td><td>챗바퀴</td><td class="num">10:25</td></tr>
+              <tr><td class="k num">4</td><td>sudo없이말해</td><td class="num">10:35</td></tr>
+              <tr><td class="k num">5</td><td>에이아이</td><td class="num">10:45</td></tr>
+              <tr><td class="k num"></td><td>휴식</td><td class="num">10:55</td></tr>
+              <tr><td class="k num">6</td><td>OVERCLOCK</td><td class="num">11:05</td></tr>
+              <tr><td class="k num">7</td><td>미원</td><td class="num">11:15</td></tr>
+              <tr><td class="k num">8</td><td>하트</td><td class="num">11:25</td></tr>
+              <tr><td class="k num">9</td><td>컴공23</td><td class="num">11:35</td></tr>
+              <tr><td class="k num">10</td><td>버그없는날</td><td class="num">11:45</td></tr>
+              <tr><td class="k num"></td><td>휴식</td><td class="num">11:55</td></tr>
+              <tr><td class="k num">11</td><td>밀당</td><td class="num">12:05</td></tr>
+              <tr><td class="k num">12</td><td>NATURA</td><td class="num">12:15</td></tr>
+              <tr><td class="k num">13</td><td>플랜티즈</td><td class="num">12:25</td></tr>
+              <tr><td class="k num">14</td><td>인생은 TRIP</td><td class="num">12:35</td></tr>
+              <tr><td class="k num">15</td><td>SKYLINE AI</td><td class="num">12:45</td></tr>
+              <tr><td class="k num"></td><td>발표 종료·심사·시상</td><td class="num">12:55~</td></tr>
+            </tbody>
+          </table>
       </div>
     </div>
   </section>
@@ -234,9 +261,12 @@
     <div class="wrap">
       <p class="kicker">AWARDS</p>
       <h2>시상</h2>
+      <p class="intro">본선 진출팀의 수준이 높아 시상을 4팀에서 10팀으로 늘렸습니다. 상금은 그대로입니다.</p>
       <div class="awards">
-        <div class="award"><h3>최우수상 · 1팀</h3><p class="amt num">30만원</p><p>상금과 상장</p></div>
-        <div class="award"><h3>우수상 · 3팀</h3><p class="amt num">각 15만원</p><p>상금과 상장</p></div>
+        <div class="award"><h3>최우수상 · 1팀</h3><p class="amt num">30만원</p><p>총장상, 상금과 상장</p></div>
+        <div class="award"><h3>우수상 · 3팀</h3><p class="amt num">각 15만원</p><p>총장상, 상금과 상장</p></div>
+        <div class="award"><h3>장려상 · 2팀</h3><p class="amt">대학장상</p><p>상장</p></div>
+        <div class="award"><h3>입선 · 4팀</h3><p class="amt">학과장상</p><p>상장</p></div>
       </div>
       <p class="after-note">심사 결과가 기준에 못 미치면 해당 상을 주지 않을 수 있습니다. 상금은 교내 규정에 따라 지급합니다. 본선 당일 다과와 식사를 제공합니다.</p>
     </div>
