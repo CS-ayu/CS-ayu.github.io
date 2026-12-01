@@ -268,6 +268,7 @@ a.dl[href]:hover{border-color:var(--blue)}
 .team .tt{font-size:15px;color:var(--ink-2);line-height:1.5}
 .team.tbd .tn{color:var(--ink-2);font-weight:700}
 .team.nosub .tn{color:#9aa0a6;text-decoration:line-through;text-decoration-thickness:2px}
+.team.final .tn::after{content:"본선 진출";display:inline-block;margin-left:8px;vertical-align:3px;font-size:12px;font-weight:700;line-height:1.4;padding:2px 8px;border-radius:999px;background:var(--accent);color:var(--on-accent);text-decoration:none}
 h2 .count{font-size:.55em;font-weight:700;color:var(--accent-text);margin-left:.35em;vertical-align:.25em}
 
 /* footer band */
